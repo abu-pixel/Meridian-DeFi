@@ -1,0 +1,6 @@
+{
+  "name": "Meridian DeFi",
+  "description": "Real-time DeFi protocol analytics, TVL trajectories, chain ecosystems, yield screener, and DEX fee metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
